@@ -1,7 +1,7 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMWE9LLU5oT0ZzbmE4UE5VYmhTNDhnQDM3LjEuMjA4LjIxMjo0NDM=#AIMFOV V2+++
 <REGEDIT+SENSI>"AIMASSIST ";
 REGEDIT 4.0 <Androi>"<ios>'
-          "Norecoil=20"
+          "Norecoil=99"
           "AimLock=80"
           "Autoheadshot=70"
           "reduce_screen_lag=60hz/s"
